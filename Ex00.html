@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM continuação</title>
+    <link rel="stylesheet" href="css/ex00.css">
+</head>
+<body>
+    <h1 id="titulo"> DOM</h1>
+    <h2>Métodos DOM</h2>
+
+    <p>Os métodos permitem manipular elementos do documento html com js</p>
+
+    <ol>
+        <li>document.getElementById("nome_do_id") - pega o elemento do html via id.</li> 
+        <li>innerHTML - inserir barra alterar conteúdo. <input type="button" value="Mudar título" onclick="mudarTitulo()"></li>
+        <li>mudar estilo - alteração de css via js. <input type="button" value= "Mudar estilo" onclick="mudarEstilo()"></li>
+        <li>classList - insere uma class no elementoem questão</li>
+           <ul>
+            <li>.add - adiciona uma class no elemento. <input type="button" value="Destacar" onclick="destacar()"></div></li>
+            <li>.remove - remove uma class no elemento. <input type="button" value="Remover Destaque" onclick="remover()"></li>
+            <li>.toggle - alterna entre inserir e remover a class. <input type="button" value="Alternar" onclick="alternar()"> </li>
+           </ul>
+
+        <li>createElement - cria elemento html. <button onclick="adicionartexto()">Adicionar texto</button></li>
+        <li>remove - remove elemento. <button onclick="removertexto()">Remover texto</button></li>
+    </ol>
+    <div id="container">
+
+
+    </div>
+
+     <script type="text/javascript" src="js/ex00.js"></script>
+    
+</body>
+</html>
